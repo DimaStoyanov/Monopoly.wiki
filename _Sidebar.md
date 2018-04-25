@@ -1,5 +1,5 @@
 ```
-public Object bayan(Object obj){
+Object bayan(Object obj){
     return obj;
 }
 ```
