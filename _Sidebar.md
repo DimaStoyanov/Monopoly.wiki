@@ -1,1 +1,1 @@
-![proekti face](https://sun9-2.userapi.com/c834704/u32989541/docs/d16/4b6c4b254561/animated_emoji_GIF-downsized_large.gif?extra=RKtaXEQ3cHV0xFTxfeJ38us1QxqMc2Ri5_uNhnbF5J-wgglCimA0T9Le-ruG9I_P_YKi0M0-r8NBbsq9dv5sbVvBAaZpyph1_1ayZw9jp62xCgZO-3ySnxyzSMdKFtNWJMYLkPQdFg)
+![proekti face](https://pp.userapi.com/c846220/v846220402/2eaaa/lCnH7ImEepo.jpg)
