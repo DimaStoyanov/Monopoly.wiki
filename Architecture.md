@@ -1,0 +1,1 @@
+Some details of how game was implementeed
