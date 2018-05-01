@@ -1,1 +1,0 @@
-![Лучше?](https://sun9-3.userapi.com/c840725/v840725125/797de/epbdknQwRls.jpg)
