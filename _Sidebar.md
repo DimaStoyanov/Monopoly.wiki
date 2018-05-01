@@ -1,1 +1,0 @@
-![proekti face](https://pp.userapi.com/c846220/v846220402/2eaaa/lCnH7ImEepo.jpg)
